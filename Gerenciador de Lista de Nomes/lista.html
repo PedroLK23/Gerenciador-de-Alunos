@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Chamada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>📋 Lista de Chamada</h1>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- Seção de entrada -->
+        <section id="entrada">
+            <h2>Adicionar Alunos</h2>
+
+            <div class="campoEntrada">
+                <label for="nomeAluno">Nome do Aluno:</label>
+                <input type="text" id="nomeAluno" placeholder="Digite o nome do aluno">
+            </div>
+
+            <div class="botoes">
+                <button id="btnAdicionar" onclick="adicionarAluno()">Adicionar Aluno</button>
+                <button onclick="gerarLista()">Gerar Lista de Chamada</button>
+            </div>
+
+            <p id="mensagem"></p>
+        </section>
+
+        <!-- Seção de saída -->
+        <section id="saida">
+            <h2>Lista Final</h2>
+            <ul id="lista"></ul>
+        </section>
+    </main>>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
